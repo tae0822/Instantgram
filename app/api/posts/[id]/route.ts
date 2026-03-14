@@ -1,11 +1,9 @@
 // import { withSessionUser } from '@/util/session';
 // import { getPost } from '@/service/posts';
 import { NextRequest, NextResponse } from 'next/server';
-import { authOptions } from '../../auth/[...nextauth]/route';
-import { getServerSession } from 'next-auth';
 import { getPost } from '@/service/posts';
 type Context = {
-  params: { id: string };
+  params: Promise<{ id: string }>;
 };
 
 export async function GET(_: NextRequest, context: Context) {

@@ -12,9 +12,12 @@ export async function PUT(req: NextRequest) {
 
     const request = bookmark ? addBookmark : removeBookmark;
 
-    return request(user.id, id) //
-      .then((res) => NextResponse.json(res))
-      .catch((error) => new Response(JSON.stringify(error), { status: 500 }));
+    try {
+       const result = await request(user.id, id);
+        return NextResponse.json(result)
+      } catch (error) {
+        return new Response(JSON.stringify(error), { status: 500 });
+      }
     })        
    
 }
