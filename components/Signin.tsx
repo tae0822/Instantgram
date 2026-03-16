@@ -18,7 +18,7 @@ function Signin({providers, callbackUrl}: Props) {
             <ColorButton
             key={provider.id}
             text={`Sign In with ${provider.name}`}
-            onClick={() => signIn(provider.id)}
+            onClick={() => signIn(provider.id, {callbackUrl: '/'})}
             size='big'
             />
         ))}
