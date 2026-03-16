@@ -15,7 +15,7 @@ export const authOptions : NextAuthOptions = {
       console.log(user)
         if(!email) return false;
 
-        addUser({
+        await addUser({
           id,
           name: name || '',
           image,

@@ -11,8 +11,10 @@ type OAuthUser = {
 
 
 export async function addUser({id, name, image, email, username} : OAuthUser){
+    const userId = id || email;
+
     return client.createIfNotExists({
-    _id: id,
+    _id: userId,
     _type: 'user',
     username,
     email,
