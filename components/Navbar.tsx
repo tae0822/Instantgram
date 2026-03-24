@@ -34,7 +34,7 @@ export default function Navbar() {
   const { data: session } = useSession();
   const user = session?.user;
   return (
-    <div className='flex justify-between items-center px-6 bg-white'>
+    <div className='flex justify-between items-center px-6 '>
       <Link href='/'>
         <h1 className='text-3xl font-bold'>Instantgram</h1>
       </Link>

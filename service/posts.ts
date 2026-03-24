@@ -120,7 +120,6 @@ export async function addComment(
 
 
 export async function createPost(userId: string, text: string, file: Blob) {
-  console.log(userId, text, file);
   const asset = await client.assets.upload('image', file)
 
     return client.create(

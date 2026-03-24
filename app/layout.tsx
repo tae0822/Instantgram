@@ -33,8 +33,8 @@ export default function RootLayout({
           </SWRConfigContext>
           </main>
         </AuthContext>
-      </body>
       <div id='portal'/>
+      </body>
     </html>
   );
 }

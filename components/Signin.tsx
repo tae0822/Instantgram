@@ -9,11 +9,11 @@ type Props ={
     callbackUrl: string
 }
 
-function Signin({providers, callbackUrl}: Props) {
+function Signin({providers}: Props) {
     if (!providers) return null;
     console.log('[porvides from Signin]', providers)
   return (
-      <section className='flex justify-center mt-24'>
+      <section className='flex justify-center mt-24 gap-5'>
         {Object.values(providers).map((provider) => (
             <ColorButton
             key={provider.id}

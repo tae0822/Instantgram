@@ -35,10 +35,15 @@ export async function getUserByUsername(username: string) {
       followers[]->{username,image},
       "bookmarks":bookmarks[]->_id
     }`
-  ).then((user)=>({...user, 
+  ).then((user)=>{
+    if(!user) return null;
+
+    return {...user, 
     following: user.following ?? [],
     followers: user.followers ?? [],
-    bookmarks: user.bookmarks ?? []}))
+    bookmarks: user.bookmarks ?? []
+  }}
+  )
 }
 
 

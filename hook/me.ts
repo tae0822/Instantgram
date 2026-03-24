@@ -19,7 +19,6 @@ async function updateFollow(targetId: string, follow: boolean) {
     body: JSON.stringify({ id: targetId, follow }),
   });
   const data = await res.json();
-  console.log('[updateFollow result from updateFollow]', data); // <- 여기에 반환값 확인
   return data;
 }
 
